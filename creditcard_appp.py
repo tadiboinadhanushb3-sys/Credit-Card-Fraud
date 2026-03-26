@@ -1,4 +1,4 @@
-import streamlit as st
+    import streamlit as st
 import pandas as pd
 import numpy as np
 import base64
@@ -166,8 +166,8 @@ st.markdown(f"""
 
 .college-name {{ font-size: 80px; font-weight: 900; letter-spacing: 2px; color: #e6f1ff; }}
 .autonomous-text {{ font-size: 32px; color: #94a3b8; margin-bottom: 20px; }}
-.project-title {{ font-size: 90px; font-weight: 900; color: #ffd700; margin: 10px 0; line-height: 1.2; text-shadow: 0px 4px 15px rgba(255,215,0,0.3); }}
-.subtitle {{ font-size: 46px; color: #64ffda; margin-bottom: 25px; }}
+.project-title {{ font-size: 90px; font-weight: 900; color: #ffffff; margin: 10px 0; line-height: 1.2; text-shadow: 0px 4px 15px rgba(255,215,0,0.3); }}
+.subtitle {{ font-size: 46px; color: #ffd700; margin-bottom: 25px; }}
 .team-section {{ display: flex; justify-content: center; gap: 20px; flex-wrap: wrap; margin-top: 15px; }}
 .team-member {{ background: rgba(100,255,218,0.08); padding: 12px 28px; border-radius: 40px; font-size: 28px; color: #ccd6f6; border: 1px solid rgba(100,255,218,0.15); }}
 
